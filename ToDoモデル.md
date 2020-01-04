@@ -4,6 +4,7 @@
 ToDoを扱うモデル
 
 ## メンバ変数
- - title
- - description
- - crearedAt
+ - title: String
+ - description: String
+ - isCleared: Boolean
+ - crearedAt: Date
